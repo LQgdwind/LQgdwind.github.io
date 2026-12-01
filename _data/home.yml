@@ -53,9 +53,10 @@ publications:
     links:
       - label: "Paper"
         url: "https://arxiv.org/pdf/2603.16496"
-  - title: "Audio-Visual World Models: Grounding Multisensory Imagination for Embodied Agents"
+  - title: "Audio-Visual World Models: Learning Physically Grounded Multisensory Dynamics"
     short_title: "Audio-Visual World Models"
-    status: "Under Review"
+    venue: "AAAI"
+    year: "2027"
     authors: >-
       Jiahua Wang*, <strong>Leqi Zheng*</strong>, Jialong Wu, Yaoxin Mao,
       Shijie Cheng
